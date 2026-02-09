@@ -1,0 +1,30 @@
+@import url(header.css);
+@import url(banner.css);
+@import url(carrosel.css);
+@import url(sugestao.css);
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url(visitados-recentemente.css);
+@import url(pre-footer.css);
+@import url(footer.css);
+:root {
+    --cor-de-fundo: #EBECEE;
+    --cor-cabecalho: #FFFFFF;
+    --cor-azul-degrade: linear-gradient(to right, #002F52, #326589);
+    --cor-texto-titulo-menu-hamburguer: #EB9B00;
+    --cor-titulo-sugestao: #002F52;
+    --cor-texto-preto: #000000;
+
+    --fonte-texto: "Poppins";
+}
+
+body {
+    height: 100vh;
+    background-color: var(--cor-de-fundo);
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+
+
+

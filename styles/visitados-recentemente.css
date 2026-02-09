@@ -1,0 +1,30 @@
+.visitados-recentemente {
+    background: var(--cor-azul-degrade);
+    text-align: center;
+    padding-bottom: 2em;
+}
+
+.visitados-recentemente__titulo {
+    padding: 2em;
+    color: var(--cor-de-fundo);
+}
+
+.visitados-recentemente__lista__topicos {
+    display: flex;
+}
+
+.visitados-recentemente__lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9em;
+    justify-content: center;
+}
+
+
+
+.visitados-recentemente__lista__topicos__link {
+    padding: 1.2em;
+    background-color: var(--cor-texto-titulo-menu-hamburguer);
+    text-decoration: none;
+    color: var(--cor-de-fundo);
+}

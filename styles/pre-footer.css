@@ -1,0 +1,51 @@
+.pre-footer__texto {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6em;
+    padding: 1.2em;
+    background-color: var(--cor-de-fundo);
+}
+
+.pre-footer__texto__titulo {
+    color: var(--cor-azul-degrade);
+    font-weight: 500;
+    font-size: 1.1rem;
+    
+}
+
+.pre-footer__texto__paragrafo {
+    color: var(--cor-azul-degrade);
+    font-weight: 200;
+    font-size: 1rem;
+}
+
+.pre-footer__pesquisa {
+    text-align: center;
+}
+
+.pre-footer__pesquisa__placeholder {
+    color: var(--cor-azul-degrade);
+    background-color: var(--cor-azul-degrade);
+    border: 2px linear-gradient(--cor-azul-degrade);
+    border-radius: 24px;
+    padding: 1em;
+    width: 80%;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.pre-footer__pesquisa__placeholder::placeholder {
+    color: var(--cor-azul-degrade);
+    font-family: var(--fonte-texto);
+    font-weight: 400;
+    background: url(../assets/Email.svg);
+    background-repeat: no-repeat;
+    background-position: 0.4em;
+    text-align: center;
+}
+
+.linha-orizontal {
+    height: 2px;
+    width: 100%;
+    background-color: #858585;
+}
